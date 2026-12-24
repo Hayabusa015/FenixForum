@@ -1,4 +1,4 @@
-# Virtual Science Department: Build Plan
+# Fenix Forum: Build Plan
 
 **Owner:** Matt Shull. **Planned:** December 24, 2026. **Status:** Planning. No building until Gate 0 is signed.
 
@@ -107,7 +107,7 @@ Reference: `docs/reference/chemistry-room-modern.png` and `docs/reference/chem_r
 
 ### 2.5 Brand: Fenix
 
-The project belongs to Matt's Fenix family. Files are in `docs/brand/`. The product name is still open.
+The project belongs to Matt's Fenix family. Files are in `docs/brand/`. **[DECIDED]** The project name is **Fenix Forum**. Keep the name in one settings file so it can be changed in one place.
 
 | Piece | Rule |
 |---|---|
@@ -446,7 +446,7 @@ Matt signs each gate in `docs/decisions.md`. No AI signs for him.
 | 5 | Teacher controls: classes, assigning, live view | Task P-01 drafts it |
 | 6 | Budget for 3D models, hosting, and AI plans | None |
 | 7 | Final currency name | Sparks |
-| 7b | Product name | None yet. "Virtual Science Department" is the working title |
+| 7b | Public name if this is ever sold. Other school software already uses "Fenix" | Fenix Forum is the project name for now |
 | 8 | Third person for walking, first person at the bench? | Yes |
 | 9 | Third-party materials: check that no Flinn or publisher content is used | Matt's own only |
 

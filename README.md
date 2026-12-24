@@ -1,4 +1,4 @@
-# Virtual Science Department
+# Fenix Forum
 
 A multiplayer science department in the browser: labs, a shared library, and room to explore.
 
