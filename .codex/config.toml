@@ -1,0 +1,3 @@
+# Two helpers at once keeps usage and file conflicts down.
+[agents]
+max_concurrent_threads_per_session = 2
