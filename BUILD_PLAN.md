@@ -105,6 +105,24 @@ Reference: `docs/reference/chemistry-room-modern.png` and `docs/reference/chem_r
 - **[DEFAULT]** Effects, pets, and loud emotes switch off at the door
 - **[DEFAULT]** Each book opens as a cream page with dark text and adjustable text size
 
+### 2.5 Brand: Fenix
+
+The project belongs to Matt's Fenix family. Files are in `docs/brand/`. The product name is still open.
+
+| Piece | Rule |
+|---|---|
+| Logo | The fire-and-ice phoenix. Do not redraw or recolor it |
+| Colors | Orange `#FF6B2C`, Flame `#FF8A3B`, Ice `#57C9FF`, Sky `#269CFF` |
+| Neutrals | Window `#080809`, Graphite `#0F0F10`, Surface `#151517`, Porcelain `#F5F5F3` |
+| Type | Geist, with Geist Mono for numbers and data |
+| Icons | Black backgrounds are part of the art. Use screen blending on dark surfaces |
+| Sound | Off until the student turns it on. Never plays in the library |
+
+**Where the full brand shows [DEFAULT]:** sign-in, loading, menus, the shop, the Sparks window, and the key.
+**Where it stays quiet [DEFAULT]:** the library and class labs keep their own approved looks.
+**The key [DEFAULT]:** the online half is fire, the classroom half is ice, and they forge into the phoenix.
+**Still needed:** course icons for Physical Science, Biology, Biology 2, and Environmental Science, in the same style.
+
 ---
 
 ## 3. How a class lab runs [DECIDED unless tagged]
@@ -428,6 +446,7 @@ Matt signs each gate in `docs/decisions.md`. No AI signs for him.
 | 5 | Teacher controls: classes, assigning, live view | Task P-01 drafts it |
 | 6 | Budget for 3D models, hosting, and AI plans | None |
 | 7 | Final currency name | Sparks |
+| 7b | Product name | None yet. "Virtual Science Department" is the working title |
 | 8 | Third person for walking, first person at the bench? | Yes |
 | 9 | Third-party materials: check that no Flinn or publisher content is used | Matt's own only |
 
