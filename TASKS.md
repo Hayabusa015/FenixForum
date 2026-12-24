@@ -1,6 +1,6 @@
 # Tasks
 
-**Status:** `todo`, `doing`, `stuck`, `review`, `done`. **Size:** S, M, or L, for how much usage to expect. **Effort** is the starting reasoning level.
+**Status:** `todo`, `doing`, `stuck`, `review`, `done`. Only the foreman changes the status. Open pull requests show what is happening right now. **Size:** S, M, or L, for how much usage to expect. **Effort** is the starting reasoning level.
 
 Rules are in `AGENTS.md`. Section numbers point to `BUILD_PLAN.md`.
 
@@ -17,13 +17,15 @@ Rules are in `AGENTS.md`. Section numbers point to `BUILD_PLAN.md`.
 | P-05 | Write the shelf list of about 40 chemicals and about 25 signature reactions | OPUS | High | M | - | MATT | Follows 6.2. Matt checks the chemistry | todo |
 | P-06 | Price licensed 3D models for characters, glassware, and furniture | SONNET | Low | S | - | MATT | A list with prices and resale terms | todo |
 
-**Gate 0: Matt approves the build.**
+**Gate 0A: Matt approves the site test.** Opens Phase 1 only.
+
+**Gate 0B: Matt approves the full build.** Every open item is answered and ownership is settled.
 
 ## Phase 1: Prove it
 
 | ID | Task | Owner | Effort | Size | Needs | Review | Done when | Status |
 |---|---|---|---|---|---|---|---|---|
-| F-01 | Set up the repo: app, folders, tests, checks on every pull request, exact versions | SOL | Medium | S | Gate 0 | OPUS | A blank page deploys to a preview and all checks run | todo |
+| F-01 | Set up the repo: app, folders, tests, checks on every pull request, exact versions | SOL | Medium | S | Gate 0A | OPUS | A blank page deploys to a preview and all checks run | todo |
 | S-01 | Build one test room at chemistry room size, with walking and a speed readout | ASTRA | High | M | F-01 | OPUS | Runs on a student Chromebook, and real numbers replace the targets in 9.1 | todo |
 | S-02 | Load-test the live connection with 25, 50, and 110 fake students | OPUS | High | M | F-01 | SOL | A report with a clear answer: keep Supabase live or change | todo |
 | M-03 | Test S-01 on the school network and a student Chromebook | MATT | - | S | S-01 | - | Loads, runs, and is not blocked | todo |
@@ -34,7 +36,7 @@ Rules are in `AGENTS.md`. Section numbers point to `BUILD_PLAN.md`.
 
 | ID | Task | Owner | Effort | Size | Needs | Review | Done when | Status |
 |---|---|---|---|---|---|---|---|---|
-| D-01 | Design the database and access rules, 9.3 | OPUS | High | L | Gate 1, P-01 | ASTRA | Tests prove students, groups, classes, and schools cannot see each other's data | todo |
+| D-01 | Design the database and access rules, 9.3 | OPUS | High | L | Gate 0B, Gate 1, P-01 | ASTRA | Tests prove students, groups, classes, and schools cannot see each other's data | todo |
 | D-02 | School Google login and roles | SOL | Medium | M | D-01 | OPUS | Only allowed school accounts get in, each with the right role | todo |
 | D-03 | Classes, rosters, and join codes | SOL | Medium | M | D-02 | OPUS | A teacher can build a class with made-up students | todo |
 | D-04 | Made-up test school with 110 students | SONNET | Low | S | D-01 | SOL | One command fills and clears it | todo |
@@ -91,7 +93,7 @@ Rules are in `AGENTS.md`. Section numbers point to `BUILD_PLAN.md`.
 
 | ID | Task | Owner | Effort | Size | Needs | Review | Done when | Status |
 |---|---|---|---|---|---|---|---|---|
-| B-01 | Design the book file format | OPUS | Medium | S | Gate 0 | SOL | Covers all five parts in section 5 | todo |
+| B-01 | Design the book file format | OPUS | Medium | S | Gate 0B | SOL | Covers all five parts in section 5 | todo |
 | B-02 | Write one perfect sample book: Section 8.2, Balancing Equations | OPUS | High | M | B-01 | MATT | Matt says this is the standard | todo |
 | B-03 | Problem generators and answer checking for Unit 8 | SOL | High | M | B-01 | OPUS | 1,000 generated problems per type all check out | todo |
 | B-04 | Build the library hall, 2.4 | ASTRA | High | L | Gate 2, A-01 | OPUS | Dark, calm, and at speed with 50 people seated | todo |
@@ -154,11 +156,31 @@ Rules are in `AGENTS.md`. Section numbers point to `BUILD_PLAN.md`.
 | X-10 | The remaining Exploration Labs, one at a time | SOL | High | L | X-05, W-22 | ASTRA, MATT | Each has its own personality and closet | todo |
 | B-30 | Books for the remaining courses | SONNET | Medium | L | B-20 | OPUS, MATT | One unit at a time | todo |
 
+## Finish work: the details
+
+This happens after the room or feature works. Details never go on top of something broken.
+
+| ID | Task | Owner | Effort | Size | Needs | Review | Done when | Status |
+|---|---|---|---|---|---|---|---|---|
+| K-01 | Drawers, cabinets, and doors: slide, weight, sound, and soft stop | ASTRA | Medium | S | L-02 | OPUS | Feels solid, and a drawer remembers it is open | todo |
+| K-02 | Goggles in first person: frame at the edge of view, missing when forgotten | ASTRA | Medium | S | W-05, L-01 | OPUS | Students notice without being told | todo |
+| K-03 | Sitting down and standing up, with the camera easing in and out | ASTRA | High | M | W-05 | OPUS | No sliding, clipping, or sudden camera jumps | todo |
+| K-04 | Liquid details: meniscus, drips, swirl, and splash | ASTRA | High | M | L-01 | OPUS | The meniscus reads correctly at eye level and wrong from above | todo |
+| K-05 | Lab life: hood hum, burner flicker, steam, and a clock with the real time | SOL | Medium | S | W-02 | ASTRA | Adds mood and stays at the speed target | todo |
+| K-06 | Drench shower, eyewash, and hood alarm | SOL | Medium | S | L-04 | ASTRA | Each one works and teaches when to use it | todo |
+| K-07 | Book details: tipping off the shelf, page curl, ribbon, and drawings that wake up | ASTRA | High | M | B-05 | OPUS | Smooth on a Chromebook, with a no-motion version | todo |
+| K-08 | Answering details: notebook paper, balancing scale, pencil circle, gold ink | SOL | Medium | M | B-05 | SONNET | Wrong answers feel helpful, never loud | todo |
+| K-09 | Library mood: lamp fade, soft shelves, firelight, quiet footsteps, own music | ASTRA | Medium | M | B-04, B-06 | OPUS | Dark and calm, with nothing flashing | todo |
+| K-10 | Scientist busts with short stories | SONNET | Low | S | B-04 | SOL | Facts are checked, and each takes under a minute to read | todo |
+| K-11 | Coats that move, patches that sit right, and calm mode at the library door | ASTRA | Medium | M | E-02 | OPUS | Works on every body type | todo |
+| K-12 | Forging the key: fire half, ice half, phoenix | ASTRA | High | M | X-05 | OPUS | A big moment for the whole room, with a reduced-motion version | todo |
+| K-13 | Fenix sign-in, loading screen, and menu sounds | SOL | Medium | M | D-02 | SONNET | Matches the brand rules, with sound off until turned on | todo |
+
 ## Phase 12: Final sweep
 
 | ID | Task | Owner | Effort | Size | Needs | Review | Done when | Status |
 |---|---|---|---|---|---|---|---|---|
-| Z-01 | Full sweep of bugs, security, speed, and access | BEST MODEL AVAILABLE | Highest | L | All above | OPUS | One ranked list of problems | todo |
+| Z-01 | Full sweep of bugs, security, speed, and access | BEST MODEL AVAILABLE | Highest | L | All above, including finish work | OPUS | One ranked list of problems | todo |
 | Z-02 | Fix the list | SOL | Medium | L | Z-01 | OPUS | Serious ones closed. Hard ones go to ASTRA | todo |
 | Z-03 | Check every book and lab for errors | SONNET | High | L | B-30, L-30 | MATT | Every answer rechecked by code | todo |
 | Z-04 | Full-load test with 110 fake students, plus a backup restore | OPUS | High | M | Z-02 | ASTRA | Holds up, and the restore works | todo |

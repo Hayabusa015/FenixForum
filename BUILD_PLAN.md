@@ -1,8 +1,8 @@
 # Fenix Forum: Build Plan
 
-**Owner:** Matt Shull. **Planned:** December 24, 2026. **Status:** Planning. No building until Gate 0 is signed.
+**Owner:** Matt Shull. **Planned:** December 24, 2026. **Status:** Planning. No building until Gate 0A is signed.
 
-This is the master plan. `AGENTS.md` has the working rules for every AI. `TASKS.md` has the task list and who does each one.
+This is the master plan. `AGENTS.md` has the working rules for every AI. `TASKS.md` has the task list and who does each one. `CONSTRUCTION.md` shows the same work as building stages, with the crew.
 
 **How to read the tags**
 
@@ -414,7 +414,7 @@ Matt signs each gate in `docs/decisions.md`. No AI signs for him.
 
 | Phase | Builds | Gate to pass |
 |---|---|---|
-| **0. Finish planning** | Missing specs, approvals, Chromebook facts | **Gate 0:** every open item answered, ownership settled, build approved |
+| **0. Finish planning** | Missing specs, approvals, Chromebook facts | **Gate 0A:** site test approved. **Gate 0B:** every open item answered, ownership settled, full build approved |
 | **1. Prove it** | One plain room on a real Chromebook, live connection load test | **Gate 1:** runs at target speed and gets through the school filter |
 | **2. Foundation** | Repo, login, database, classes | Security review passes |
 | **3. Chemistry room** | The room, movement, basic avatar | **Gate 2:** Matt says it looks right |
@@ -435,7 +435,7 @@ Matt signs each gate in `docs/decisions.md`. No AI signs for him.
 
 ## 12. Still open
 
-### Needs Matt before Gate 0 [OPEN]
+### Needs Matt before Gate 0B [OPEN]
 
 | # | Question | Default if any |
 |---|---|---|

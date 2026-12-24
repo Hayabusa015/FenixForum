@@ -6,7 +6,8 @@ Only Matt fills this in. AIs may read it but never sign it.
 
 | Gate | What it allows | Signed by | Date |
 |---|---|---|---|
-| Gate 0 | Building can start | | |
+| Gate 0A | The site test can start: Phase 1 only, no student data | | |
+| Gate 0B | The full build can start | | |
 | Gate 1 | It runs at school | | |
 | Gate 2 | The chemistry room looks right | | |
 | Gate 3 | Real student data can be used | | |
